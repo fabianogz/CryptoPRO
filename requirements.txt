@@ -1,0 +1,17 @@
+# CryptoPro - Dependências do Sistema de Criptografia Moderna
+# Instale com: pip install -r requirements.txt
+
+# Criptografia e Segurança
+cryptography>=41.0.0        # Biblioteca de criptografia AES-256-GCM
+
+# Interface Gráfica
+tkinterdnd2>=0.4.0          # Funcionalidade drag-and-drop para Tkinter
+
+# Processamento de Imagens
+pillow>=10.0.0              # Manipulação de imagens PNG para ícones
+
+# Dependências do Sistema (automaticamente instaladas)
+# - tkinter (incluído no Python)
+# - hashlib (biblioteca padrão)
+# - secrets (biblioteca padrão)
+# - ctypes (biblioteca padrão)
